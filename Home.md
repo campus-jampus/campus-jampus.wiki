@@ -7,9 +7,9 @@ Campus Jampus is a web app that brings UH musicians together for jam sessions an
 
 ## Contact Us
 ### Group Members
-Kendal Oya
-Nicholas Takamatsu
-Tevin Takata
+Kendal Oya  
+Nicholas Takamatsu  
+Tevin Takata  
 
 ### Email Contact Information
 campusjampus@gmail.com
