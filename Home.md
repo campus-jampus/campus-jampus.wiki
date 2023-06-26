@@ -31,4 +31,9 @@ When you think your profile looks good, head over to the Discover page on the na
 
 ![Discover Image](https://github.com/campus-jampus/campus-jampus/blob/main/app/public/images/discover.png)
 
+Security Notes: 
+This software is provided as-is, and while efforts have been made to ensure its security, we cannot guarantee that it is entirely free from vulnerabilities. It is advised to regularly update and apply security patches.
 
+© 2023 Campus Jampus. All rights reserved.
+
+No part of this project, including but not limited to its software code, design elements, and content, may be reproduced, distributed, or modified without the prior written permission of the copyright owner.
